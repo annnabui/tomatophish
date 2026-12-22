@@ -88,8 +88,16 @@ export function CustomerScreen({ cart, customer, setCustomer, method, setMethod,
       </div>
       <OrderDetails cart={cart} />
       <label className="field">
-        <span className="field__label">Your name (optional)</span>
-        <input className="field__input" value={customer} onChange={(e) => setCustomer(e.target.value)} placeholder="First name is fine" autoComplete="given-name" />
+        <span className="field__label">Your name</span>
+        <input
+          className="field__input"
+          value={customer}
+          onChange={(e) => setCustomer(e.target.value)}
+          placeholder="First name is fine"
+          autoComplete="given-name"
+          required
+          aria-required
+        />
         <span className="field__hint">So we can find your sale if anything goes wrong.</span>
       </label>
       <p className="t-small-strong">Pay with</p>
@@ -113,10 +121,12 @@ export function CustomerScreen({ cart, customer, setCustomer, method, setMethod,
         </div>
       </div>
       <div className="stack-4" style={{ gap: 8, alignItems: "center" }}>
-        <Button variant="secondary" onClick={onHandBack}>
+        <Button variant="secondary" onClick={onHandBack} disabled={!customer.trim()}>
           {method === "Cash" ? "Hand back to staff" : "I've paid · hand back to staff"}
         </Button>
-        <p className="t-small c-secondary" style={{ textAlign: "center" }}>Staff will check the payment and finish your order.</p>
+        <p className="t-small c-secondary" style={{ textAlign: "center" }}>
+          {customer.trim() ? "Staff will check the payment and finish your order." : "Add your name above to continue."}
+        </p>
       </div>
     </main>
   );
@@ -156,7 +166,7 @@ export function StaffScreen({ cart, customer, method, setMethod, onLog, onBack, 
       <span className="tag tag--inverse">Staff only</span>
       <div className="stack-2">
         <p className="t-body c-secondary">
-          {customer.trim() || "No name"} · {n} {n === 1 ? "item" : "items"}
+          {customer.trim()} · {n} {n === 1 ? "item" : "items"}
         </p>
         <p className="t-display">{money(total)}</p>
       </div>
@@ -191,7 +201,7 @@ export function StaffScreen({ cart, customer, method, setMethod, onLog, onBack, 
 
       <div className="spacer" />
       <div className="stack-4" style={{ gap: 8 }}>
-        <Button disabled={short} onClick={() => onLog(method === "Cash" ? { received: cash ?? total, change: cash != null ? Math.max(0, cash - total) : 0 } : { received: null, change: null })}>
+        <Button disabled={short || !customer.trim()} onClick={() => onLog(method === "Cash" ? { received: cash ?? total, change: cash != null ? Math.max(0, cash - total) : 0 } : { received: null, change: null })}>
           Log sale · {money(total)}
         </Button>
         <Button variant="secondary" onClick={onBack}>Back to cart</Button>

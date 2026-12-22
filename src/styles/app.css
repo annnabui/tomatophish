@@ -47,6 +47,7 @@ input { font: inherit; }
 .btn--primary:active { background: var(--color-bg-accent-pressed); }
 .btn--primary:disabled { background: var(--color-bg-track); color: var(--color-text-disabled); cursor: default; }
 .btn--secondary { background: var(--color-bg-surface); border: 1px solid var(--color-border-strong); color: var(--color-text-primary); }
+.btn--secondary:disabled { color: var(--color-text-disabled); border-color: var(--color-border-default); cursor: default; }
 .btn--ghost { color: var(--color-text-secondary); }
 .btn--medium { height: 44px; border-radius: var(--radius-sm); font: 600 15px/20px var(--font-body); width: auto; }
 .btn--small-danger { height: 36px; width: auto; padding: 0 12px; border: 1px solid var(--color-border-strong); border-radius: 8px; color: var(--color-text-danger); font: 600 14px/20px var(--font-body); }

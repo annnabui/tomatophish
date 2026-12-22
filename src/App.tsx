@@ -143,7 +143,7 @@ export default function App() {
         priceNote: l.priceNote,
       })),
     };
-    const who = sale.customer ? `${sale.customer}'s sale` : "Sale";
+    const who = `${sale.customer}'s sale`;
     resetSale();
     setFlow(null);
     setTab("sell");
