@@ -1,0 +1,302 @@
+[
+ {
+  "code": "EW-A",
+  "artist": "EMMA",
+  "name": "dotonbori, osaka (BWN)",
+  "type": "riso, prints",
+  "price": 30.0,
+  "priceText": null,
+  "qty": 9,
+  "notes": ""
+ },
+ {
+  "code": "EW-A2",
+  "artist": "EMMA",
+  "name": "dotonbori, osaka (BLK)",
+  "type": "riso, prints",
+  "price": 30.0,
+  "priceText": null,
+  "qty": 10,
+  "notes": ""
+ },
+ {
+  "code": "EW-D1",
+  "artist": "EMMA",
+  "name": "Say Gex (button)",
+  "type": "buttons",
+  "price": 2.0,
+  "priceText": null,
+  "qty": 122,
+  "notes": "3 for 5; traded 6 for free"
+ },
+ {
+  "code": "EW-M",
+  "artist": "EMMA",
+  "name": "FUCK ICE!",
+  "type": "prints",
+  "price": 15.0,
+  "priceText": null,
+  "qty": null,
+  "notes": ""
+ },
+ {
+  "code": "EW-O",
+  "artist": "EMMA",
+  "name": "Afternoon in the Orchard",
+  "type": "etching, postcards",
+  "price": 10.0,
+  "priceText": null,
+  "qty": 21,
+  "notes": ""
+ },
+ {
+  "code": "EW-L",
+  "artist": "EMMA",
+  "name": "tomatophish stickers",
+  "type": "stickers",
+  "price": 3.0,
+  "priceText": null,
+  "qty": null,
+  "notes": "QTY: not sure"
+ },
+ {
+  "code": "RK-A",
+  "artist": "REN",
+  "name": "Miffy Says F*ck You!",
+  "type": "woodblock, prints",
+  "price": 25.0,
+  "priceText": null,
+  "qty": 9,
+  "notes": ""
+ },
+ {
+  "code": "RK-J",
+  "artist": "REN",
+  "name": "Happy New Beer",
+  "type": "prints",
+  "price": null,
+  "priceText": "$2 or free with miffy purchase",
+  "qty": 8,
+  "notes": ""
+ },
+ {
+  "code": "JXW-I",
+  "artist": "JAX",
+  "name": "Tiles Together",
+  "type": "prints, woodblock",
+  "price": 22.0,
+  "priceText": null,
+  "qty": 7,
+  "notes": "*comes with bookmark!"
+ },
+ {
+  "code": "LL-A1",
+  "artist": "LAURA",
+  "name": "Cat Gods (SINGLE)",
+  "type": "riso, postcards",
+  "price": 5.0,
+  "priceText": null,
+  "qty": null,
+  "notes": ""
+ },
+ {
+  "code": "LL-A2",
+  "artist": "LAURA",
+  "name": "Cat Gods (SET OF 5)",
+  "type": "riso, postcards",
+  "price": 22.0,
+  "priceText": null,
+  "qty": null,
+  "notes": ""
+ },
+ {
+  "code": "LL-A3",
+  "artist": "LAURA",
+  "name": "Cat Gods (LARGE)",
+  "type": "riso, postcards",
+  "price": 15.0,
+  "priceText": null,
+  "qty": null,
+  "notes": ""
+ },
+ {
+  "code": "LL-D",
+  "artist": "LAURA",
+  "name": "Fruits",
+  "type": "tote bag",
+  "price": 15.0,
+  "priceText": null,
+  "qty": null,
+  "notes": ""
+ },
+ {
+  "code": "JZW-G",
+  "artist": "JAZZ",
+  "name": "Love is…",
+  "type": "buttons",
+  "price": 3.0,
+  "priceText": null,
+  "qty": null,
+  "notes": ""
+ },
+ {
+  "code": "JZW-J",
+  "artist": "JAZZ",
+  "name": "I ♡ MY FILIPINA PRINCESS (SMALL)",
+  "type": "buttons",
+  "price": 1.5,
+  "priceText": null,
+  "qty": null,
+  "notes": ""
+ },
+ {
+  "code": "MC-A2",
+  "artist": "MICHA",
+  "name": "BLOCK-TANICAL (8×8)",
+  "type": "riso",
+  "price": 15.0,
+  "priceText": null,
+  "qty": 19,
+  "notes": ""
+ },
+ {
+  "code": "MC-E",
+  "artist": "MICHA",
+  "name": "Bob-omb",
+  "type": "riso",
+  "price": 15.0,
+  "priceText": null,
+  "qty": 19,
+  "notes": ""
+ },
+ {
+  "code": "MC-D",
+  "artist": "MICHA",
+  "name": "Luna Character Buttons (SMALL)",
+  "type": "buttons",
+  "price": 1.0,
+  "priceText": null,
+  "qty": 9,
+  "notes": ""
+ },
+ {
+  "code": "MC-F",
+  "artist": "MICHA",
+  "name": "LUNA Character Buttons (LARGE)",
+  "type": "buttons",
+  "price": 3.0,
+  "priceText": null,
+  "qty": 20,
+  "notes": ""
+ },
+ {
+  "code": "EL-A",
+  "artist": "ERIKA",
+  "name": "Miffy in my Room",
+  "type": "prints",
+  "price": 16.0,
+  "priceText": null,
+  "qty": 4,
+  "notes": ""
+ },
+ {
+  "code": "EL-C",
+  "artist": "ERIKA",
+  "name": "Jar of Belly Buttons",
+  "type": "prints",
+  "price": 12.0,
+  "priceText": null,
+  "qty": 4,
+  "notes": ""
+ },
+ {
+  "code": "AA-F",
+  "artist": "ANJALI",
+  "name": "bite here",
+  "type": "other",
+  "price": 2.0,
+  "priceText": null,
+  "qty": 1,
+  "notes": ""
+ },
+ {
+  "code": "AA-I",
+  "artist": "ANJALI",
+  "name": "times new romantic",
+  "type": "other",
+  "price": 2.0,
+  "priceText": null,
+  "qty": 8,
+  "notes": ""
+ },
+ {
+  "code": "AA-G",
+  "artist": "ANJALI",
+  "name": "meat girl",
+  "type": "other",
+  "price": 2.0,
+  "priceText": null,
+  "qty": 2,
+  "notes": ""
+ },
+ {
+  "code": "AA-H",
+  "artist": "ANJALI",
+  "name": "soy boy",
+  "type": "other",
+  "price": 2.0,
+  "priceText": null,
+  "qty": 3,
+  "notes": ""
+ },
+ {
+  "code": "AA-J",
+  "artist": "ANJALI",
+  "name": "Graveyard Angel (INKJET)",
+  "type": "prints, inkjet",
+  "price": 10.0,
+  "priceText": null,
+  "qty": null,
+  "notes": "QTY: im so sorry idk"
+ },
+ {
+  "code": "AA-K",
+  "artist": "ANJALI",
+  "name": "Soft Spring (INKJET)",
+  "type": "inkjet, prints",
+  "price": 10.0,
+  "priceText": null,
+  "qty": null,
+  "notes": "QTY: im so sorry idk"
+ },
+ {
+  "code": "AB-A",
+  "artist": "ANNA",
+  "name": "Scrap fabric pouch",
+  "type": "fabric goods",
+  "price": 35.0,
+  "priceText": null,
+  "qty": 4,
+  "notes": ""
+ },
+ {
+  "code": "AB-B",
+  "artist": "ANNA",
+  "name": "Emoticon temporary tattoo",
+  "type": "misc.",
+  "price": 6.0,
+  "priceText": null,
+  "qty": 10,
+  "notes": ""
+ },
+ {
+  "code": "LL-Z",
+  "artist": "LAURA",
+  "name": "Mutual Aid (zine)",
+  "type": "zines",
+  "price": null,
+  "priceText": "PWYW",
+  "qty": null,
+  "notes": ""
+ }
+]
