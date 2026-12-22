@@ -57,7 +57,7 @@ Save the collective's QR images as `public/qr/zelle.png` and `public/qr/venmo.pn
 
 1. Push this folder to a GitHub repo.
 2. In the repo, open **Settings → Pages** and set **Source** to **GitHub Actions**.
-3. Open **Settings → Secrets and variables → Actions → Variables** and add `VITE_API_URL` with the `/exec` URL.
+3. The sheet's `/exec` URL is in `.env.production`. If you make a new deployment with a new URL, update it there.
 4. Every push to `main` builds and publishes the site. On a phone, open it in Safari or Chrome and choose **Add to Home Screen**.
 
 ## Where things live
