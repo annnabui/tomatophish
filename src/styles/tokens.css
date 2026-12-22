@@ -1,0 +1,80 @@
+/* Design tokens from the tomatophish POS Figma file (variables + text styles). */
+:root {
+  /* primitives */
+  --ink-900: #17171a;
+  --ink-600: #5c5c63;
+  --ink-400: #b8b8be;
+  --stone-300: #cfcfc9;
+  --stone-200: #e2e2dd;
+  --stone-150: #e6e6e1;
+  --stone-100: #edede8;
+  --stone-50: #f4f4f1;
+  --white: #ffffff;
+  --tomato-500: #d2352a;
+  --tomato-700: #a82a20;
+  --tomato-50: #fdedeb;
+  --amber-50: #fff4e5;
+  --amber-900: #6b3a00;
+  --green-600: #0f766e;
+  --green-50: #e7f5f3;
+  --red-600: #b42318;
+
+  /* semantic */
+  --color-bg-app: var(--stone-50);
+  --color-bg-surface: var(--white);
+  --color-bg-subtle: var(--stone-100);
+  --color-bg-track: var(--stone-150);
+  --color-bg-inverse: var(--ink-900);
+  --color-bg-accent: var(--tomato-500);
+  --color-bg-accent-pressed: var(--tomato-700);
+  --color-bg-accent-subtle: var(--tomato-50);
+  --color-bg-warning: var(--amber-50);
+  --color-bg-success: var(--green-50);
+  --color-text-primary: var(--ink-900);
+  --color-text-secondary: var(--ink-600);
+  --color-text-disabled: var(--ink-400);
+  --color-text-on-accent: var(--white);
+  --color-text-accent: var(--tomato-500);
+  --color-text-warning: var(--amber-900);
+  --color-text-success: var(--green-600);
+  --color-text-danger: var(--red-600);
+  --color-border-default: var(--stone-200);
+  --color-border-strong: var(--stone-300);
+  --color-border-accent: var(--tomato-500);
+
+  /* spacing + radius */
+  --spacing-2xs: 4px;
+  --spacing-xs: 8px;
+  --spacing-sm: 12px;
+  --spacing-md: 16px;
+  --spacing-lg: 20px;
+  --spacing-xl: 24px;
+  --spacing-2xl: 32px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-full: 999px;
+
+  --font-display: "Space Grotesk", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+/* text styles */
+.t-display { font: 700 44px/48px var(--font-display); }
+.t-title { font: 700 28px/34px var(--font-display); }
+.t-heading { font: 700 20px/26px var(--font-display); }
+.t-body-strong { font: 600 16px/22px var(--font-body); }
+.t-body { font: 400 16px/22px var(--font-body); }
+.t-label { font: 600 15px/20px var(--font-body); }
+.t-small { font: 400 14px/20px var(--font-body); }
+.t-small-strong { font: 600 14px/20px var(--font-body); }
+.t-caption { font: 400 12px/16px var(--font-body); }
+.t-caption-strong { font: 600 12px/16px var(--font-body); }
+
+.c-primary { color: var(--color-text-primary); }
+.c-secondary { color: var(--color-text-secondary); }
+.c-disabled { color: var(--color-text-disabled); }
+.c-accent { color: var(--color-text-accent); }
+.c-danger { color: var(--color-text-danger); }
+.c-success { color: var(--color-text-success); }
+.c-warning { color: var(--color-text-warning); }
