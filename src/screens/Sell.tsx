@@ -46,7 +46,6 @@ export function SellScreen({ fair, items, cart, setCart, cartOpen, setCartOpen, 
 
   const count = cart.reduce((a, l) => a + l.qty, 0);
   const total = cart.reduce((a, l) => a + l.qty * l.price, 0);
-  const fairTotal = fair.revenue;
 
   function add(item: Item) {
     if (item.qtyLeft != null && item.qtyLeft <= 0) return;
@@ -78,7 +77,6 @@ export function SellScreen({ fair, items, cart, setCart, cartOpen, setCartOpen, 
     <>
       <header className="sell-head">
         <h1 className="t-title ellipsis" style={{ margin: 0 }}>{fair.name}</h1>
-        <span className="pill-total">Today {shortMoney(Math.round(fairTotal * 100) / 100)}</span>
       </header>
       <div style={{ padding: "0 20px 12px" }}>
         <SearchField value={query} onChange={setQuery} placeholder="Search items or artists" />

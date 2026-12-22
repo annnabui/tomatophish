@@ -92,7 +92,6 @@ input { font: inherit; }
 
 /* Sell header */
 .sell-head { padding: 24px 20px 16px; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
-.pill-total { padding: 8px 14px; border-radius: 999px; background: var(--color-bg-inverse); color: var(--color-text-on-accent); font: 600 14px/20px var(--font-body); white-space: nowrap; }
 
 /* ItemCard */
 .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; padding: 0 20px calc(180px + env(safe-area-inset-bottom)); }
