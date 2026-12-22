@@ -24,10 +24,8 @@ jobs:
           node-version: 20
           cache: npm
       - run: npm ci
+      # The sheet's web app URL comes from .env.production
       - run: npm run build
-        env:
-          # Set this under Settings → Secrets and variables → Actions → Variables
-          VITE_API_URL: ${{ vars.VITE_API_URL }}
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
