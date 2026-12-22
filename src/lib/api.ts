@@ -14,7 +14,15 @@ import demoSalesRaw from "../demoSales.json";
  */
 
 const API_URL = (import.meta.env.VITE_API_URL as string | undefined)?.trim() || "";
-export const IS_DEMO = !API_URL;
+// Demo mode: no sheet connected, or "?demo" in the address (for presenting).
+const DEMO_PARAM = (() => {
+  try {
+    return new URLSearchParams(location.search).has("demo");
+  } catch {
+    return false;
+  }
+})();
+export const IS_DEMO = !API_URL || DEMO_PARAM;
 
 export class AuthError extends Error {}
 
@@ -30,7 +38,8 @@ const store = {
   del: (k: string) => { try { localStorage.removeItem(k); } catch { mem.delete(k); } },
 };
 
-const OUTBOX_KEY = "tp-outbox";
+// Demo keeps its own queue so practice sales never reach the real sheet.
+const OUTBOX_KEY = IS_DEMO ? "tp-demo-outbox" : "tp-outbox";
 const PIN_KEY = "tp-pin";
 
 export const getPin = () => store.get(PIN_KEY) || "";

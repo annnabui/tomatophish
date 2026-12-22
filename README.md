@@ -19,6 +19,10 @@ npm run dev
 
 With no sheet connected it runs in **demo mode**: sample items from Show Don't Tell, kept only in your browser. Nothing goes to the sheet.
 
+### Demo link for presenting
+
+Add `?demo` to the site's address, e.g. `https://annnabui.github.io/tomatophish/?demo`. It runs on the Show Don't Tell sample data and never touches the sheet, even though the real site is connected. **Reset demo** in the yellow banner puts the sample data back.
+
 ## Connect it to the master sheet
 
 1. Open the master workbook (*tomatophish POS — inventory & sales*) and go to **Extensions → Apps Script**.
