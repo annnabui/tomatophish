@@ -126,12 +126,52 @@ function listFairs_() {
 
 function inventoryByCode_() {
   var map = {};
+  var links = imageLinks_();
   rows_(SHEETS.inventory).forEach(function (r) {
     var code = str_(r[0]);
     if (!code) return;
-    map[code] = { artist: str_(r[1]), name: str_(r[2]), type: str_(r[3]), price: r[7], pwyw: /^y/i.test(str_(r[8])), image: r[9] };
+    map[code] = { artist: str_(r[1]), name: str_(r[2]), type: str_(r[3]), price: r[7], pwyw: /^y/i.test(str_(r[8])), image: links[code] || r[9] };
   });
   return map;
+}
+
+/**
+ * Photo links from INVENTORY's Image URL column. A Drive file chip only shows
+ * the file name as its value, so the link is read from the chip itself through
+ * the Sheets API. Kept for 5 minutes so the booth site stays quick.
+ */
+function imageLinks_() {
+  var cache = CacheService.getScriptCache();
+  var hit = cache.get("img-links");
+  if (hit) return JSON.parse(hit);
+  var out = {};
+  try {
+    var url = "https://sheets.googleapis.com/v4/spreadsheets/" + SpreadsheetApp.getActive().getId() +
+      "?includeGridData=true" +
+      "&ranges=" + encodeURIComponent(SHEETS.inventory + "!A2:A") +
+      "&ranges=" + encodeURIComponent(SHEETS.inventory + "!J2:J") +
+      "&fields=" + encodeURIComponent("sheets.data(startColumn,rowData.values(formattedValue,hyperlink,chipRuns.chip.richLinkProperties.uri))");
+    var res = JSON.parse(UrlFetchApp.fetch(url, { headers: { Authorization: "Bearer " + ScriptApp.getOAuthToken() } }).getContentText());
+    var data = res.sheets[0].data;
+    var codeCol = data.filter(function (d) { return !d.startColumn; })[0] || {};
+    var imgCol = data.filter(function (d) { return d.startColumn === 9; })[0] || {};
+    var codes = codeCol.rowData || [], imgs = imgCol.rowData || [];
+    for (var i = 0; i < codes.length; i++) {
+      var code = str_(((codes[i].values || [])[0] || {}).formattedValue);
+      var cell = ((imgs[i] || {}).values || [])[0] || {};
+      var link = cell.hyperlink || "";
+      (cell.chipRuns || []).forEach(function (run) {
+        var uri = run.chip && run.chip.richLinkProperties && run.chip.richLinkProperties.uri;
+        if (uri) link = uri;
+      });
+      if (!link && /^https?:/.test(str_(cell.formattedValue))) link = str_(cell.formattedValue);
+      if (code && link) out[code] = link;
+    }
+  } catch (err) {
+    // Without photos the site still works; it shows the placeholder.
+  }
+  cache.put("img-links", JSON.stringify(out), 300);
+  return out;
 }
 
 function getFair_(fairId) {

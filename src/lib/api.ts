@@ -95,7 +95,7 @@ const firstNumber = (s?: string | null) => {
 };
 
 type DemoDb = { fairs: Fair[]; items: Record<string, Item[]>; sales: Sale[] };
-const DEMO_KEY = "tp-demo-v2";
+const DEMO_KEY = "tp-demo-v3";
 
 function demoSeed(): DemoDb {
   const items: Item[] = (demoItemsRaw as any[]).map((r) => ({
@@ -106,6 +106,7 @@ function demoSeed(): DemoDb {
     price: r.priceText === "PWYW" ? null : r.price ?? firstNumber(r.priceText),
     priceText: r.priceText === "PWYW" ? "PWYW" : undefined,
     qtyLeft: r.qty,
+    imageUrl: r.imageUrl || undefined,
     notes: [r.notes, r.price == null && r.priceText && r.priceText !== "PWYW" ? r.priceText : ""].filter(Boolean).join(" · ") || undefined,
   }));
   // Mark one item sold out so the grid shows that state.

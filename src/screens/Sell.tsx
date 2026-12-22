@@ -1,7 +1,7 @@
 import { useMemo, useState } from "react";
 import type { CartLine, Fair, Item } from "../types";
-import { AmountField, Button, Chip, SearchField, Sheet } from "../components/ui";
-import { CheckIcon, ImageIcon, MinusIcon, PlusIcon, TrashIcon } from "../icons";
+import { AmountField, Button, Chip, Photo, SearchField, Sheet } from "../components/ui";
+import { CheckIcon, MinusIcon, PlusIcon, TrashIcon } from "../icons";
 import { TYPE_ORDER, money, parseMoney, shortMoney } from "../lib/format";
 
 type Props = {
@@ -101,7 +101,7 @@ export function SellScreen({ fair, items, cart, setCart, cartOpen, setCartOpen, 
               disabled={soldOut}
               aria-label={`${item.name}, ${priceLabel(item)}${q ? `, ${q} in cart` : ""}`}
             >
-              <div className="item__img">{item.imageUrl ? <img src={item.imageUrl} alt="" loading="lazy" /> : <ImageIcon />}</div>
+              <div className="item__img"><Photo src={item.imageUrl} /></div>
               {q > 0 && (
                 <span className="item__badge">
                   <CheckIcon />
@@ -151,7 +151,7 @@ export function SellScreen({ fair, items, cart, setCart, cartOpen, setCartOpen, 
           </div>
           {cart.map((l, idx) => (
             <div className="cart-line" key={l.item.code + idx}>
-              <div className="thumb">{l.item.imageUrl ? <img src={l.item.imageUrl} alt="" /> : <ImageIcon size={20} />}</div>
+              <div className="thumb"><Photo src={l.item.imageUrl} size={20} /></div>
               <button className="stack-2" style={{ flex: 1, minWidth: 0 }} onClick={() => setEditIdx(idx)} aria-label={`Edit price of ${l.item.name}`}>
                 <p className="t-small-strong">{l.item.name}</p>
                 <p className="t-caption c-secondary">

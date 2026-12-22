@@ -1,5 +1,5 @@
-import { useEffect, type ReactNode } from "react";
-import { FairsIcon, LogIcon, SearchIcon, SellIcon, ToastCheckIcon } from "../icons";
+import { useEffect, useState, type ReactNode } from "react";
+import { FairsIcon, ImageIcon, LogIcon, SearchIcon, SellIcon, ToastCheckIcon } from "../icons";
 
 export type Tab = "fairs" | "sell" | "log";
 
@@ -118,3 +118,10 @@ export const AmountField = ({ label, value, onChange, hint, autoFocus }: { label
     {hint && <span className="field__hint">{hint}</span>}
   </div>
 );
+
+/** Item photo, or the image placeholder when there's none or it won't load. */
+export function Photo({ src, size = 28 }: { src?: string; size?: number }) {
+  const [failed, setFailed] = useState(false);
+  if (!src || failed) return <ImageIcon size={size} />;
+  return <img src={src} alt="" loading="lazy" referrerPolicy="no-referrer" onError={() => setFailed(true)} />;
+}

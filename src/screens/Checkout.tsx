@@ -1,8 +1,8 @@
 import { useState } from "react";
 import type { CartLine, Method } from "../types";
 import { METHODS } from "../types";
-import { Button, Chip } from "../components/ui";
-import { ChevronDownIcon, ChevronUpIcon, ImageIcon, QrIcon } from "../icons";
+import { Button, Chip, Photo } from "../components/ui";
+import { ChevronDownIcon, ChevronUpIcon, QrIcon } from "../icons";
 import { joinNames, money, parseMoney } from "../lib/format";
 import { CONFIG } from "../config";
 
@@ -28,7 +28,7 @@ function OrderDetails({ cart, showNotes }: { cart: CartLine[]; showNotes?: boole
           <div className="order__items">
             {cart.map((l, i) => (
               <div className="cart-line" key={i}>
-                <div className="thumb">{l.item.imageUrl ? <img src={l.item.imageUrl} alt="" /> : <ImageIcon size={20} />}</div>
+                <div className="thumb"><Photo src={l.item.imageUrl} size={20} /></div>
                 <div className="stack-2" style={{ flex: 1, minWidth: 0 }}>
                   <p className="t-body-strong">{l.item.name}</p>
                   <p className="t-caption c-secondary">
